@@ -1,0 +1,12 @@
+node_modules/
+dist/
+mobile/node_modules/
+mobile/.expo/
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/uploads/
+.env
+.env.local
+backend/.env
+mobile/.env
